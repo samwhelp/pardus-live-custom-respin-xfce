@@ -13,3 +13,12 @@
 
 calamares
 calamares-settings-debian
+
+
+
+
+##
+## ## Package / filesystem
+##
+
+e2fsprogs
