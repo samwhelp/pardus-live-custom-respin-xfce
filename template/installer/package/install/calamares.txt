@@ -1,14 +1,14 @@
 
 
 ##
-## # calamares
+## # Calamares
 ##
 
 
 
 
 ##
-## ## Package / calamares
+## ## Package / Calamares
 ##
 
 calamares
@@ -18,7 +18,7 @@ calamares-settings-debian
 
 
 ##
-## ## Package / filesystem
+## ## Package / Filesystem
 ##
 
 e2fsprogs
