@@ -1518,7 +1518,7 @@ function base_dconf_package_install () {
 	echo "## [Worker] base_dconf_package_install"
 	echo "################################################################################"
 
-	echo "==== install dconf-cli package ===="
+	echo "==== install dconf package ===="
 
 	local run_cmd="apt-get install -y --install-recommends
 		dconf-cli
