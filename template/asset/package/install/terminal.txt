@@ -45,7 +45,7 @@ xfce4-terminal
 ## ## Package / Terminal / lxterminal
 ##
 
-#lxterminal
+lxterminal
 
 
 
@@ -64,6 +64,15 @@ xfce4-terminal
 ##
 
 #gnome-terminal
+
+
+
+
+##
+## ## Package / Terminal / ptyxis
+##
+
+#ptyxis
 
 
 
